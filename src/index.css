@@ -1,0 +1,59 @@
+/* Global minimal reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+body {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+}
+
+/* منع أي overflow أفقي ناتج عن الهيدر أو القوائم */
+
+
+.Header,
+.Header__inner,
+.MobileMenu {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+/* ===== GLOBAL OVERFLOW FIX ===== */
+/* ===== GLOBAL SAFE OVERFLOW FIX ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+}
+
+:root {
+  --header-height: 72px;
+}

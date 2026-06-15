@@ -1,0 +1,162 @@
+/* ================= Scoped colors ================= */
+.Education {
+  --bg: #ffffff;
+  --primary: #3f9194;
+  --secondary: #6e6d6d;
+  --ink: #243636;
+}
+
+/* ================= SECTION ================= */
+.Education {
+  width: 100%;
+  background-color: var(--bg);
+  padding: 70px 0;       /* 👈 ارتفاع أقل */
+  box-sizing: border-box;
+}
+
+/* ================= TITLE ================= */
+.Education__title {
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 50px;
+  position: relative;
+}
+
+/* underline */
+.Education__title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: var(--primary);
+  margin: 14px auto 0;
+  border-radius: 2px;
+}
+
+/* ================= CONTAINER ================= */
+.Education__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+/* ================= CARD ================= */
+.Education__card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 26px;
+
+  border: 1px solid rgba(63, 145, 148, 0.35);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.04);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.Education__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.07);
+  border-color: var(--primary);
+}
+
+/* ================= ICON ================= */
+.Education__icon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  background-color: var(--primary);
+  color: #fff;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+}
+
+/* ================= CONTENT ================= */
+.Education__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ================= DEGREE ================= */
+.Education__degree {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ================= META ================= */
+.Education__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.9rem;
+  color: var(--secondary);
+}
+
+.Education__institution {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.Education__period {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ================= DESCRIPTION ================= */
+.Education__desc {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--ink);
+}
+
+/* ================= Arabic (TEXT ONLY) ================= */
+.Education[data-lang="ar"] {
+  text-align: right;
+}
+
+.Education[data-lang="ar"] .Education__content {
+  text-align: right;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .Education {
+    padding: 55px 0;
+  }
+
+  .Education__title {
+    font-size: 2rem;
+  }
+
+  .Education__container {
+    padding: 0 16px;
+  }
+
+  .Education__card {
+    padding: 22px;
+    gap: 16px;
+  }
+
+  .Education__icon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+}

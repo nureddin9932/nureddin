@@ -1,0 +1,50 @@
+.Contact {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Form */
+.Contact__form {
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Inputs */
+.Contact__input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  resize: none;
+  font-family: inherit;
+}
+
+.Contact__input:focus {
+  outline: none;
+  border-color: #111;
+}
+
+/* Button */
+.Contact__btn {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #111;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.Contact__btn:hover {
+  background: #000;
+}
+
+/* RTL */
+html[dir="rtl"] .Contact__form {
+  direction: rtl;
+}
